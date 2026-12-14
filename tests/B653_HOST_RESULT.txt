@@ -1,0 +1,84 @@
+{'ok': True, 'code': 'CAPACITY_READ', 'target': 'D_wifi_udp2_37eeaf0d358', 'deviceId': '6CF232A7DBCC', 'protocol': 'WIFI_UDP', 'heapFreeBytes': 210000, 'largestBlockBytes': 100000, 'flashBytes': 4194304, 'otaSlotBytes': 1310720, 'fileStorageFreeBytes': None, 'requestedBytes': 0, 'sizeCheckOnly': True}
+PASS B64 fresh capacity through real Core to mock UDP
+PASS B64 size 65536
+PASS B64 size 1310720
+PASS B64 size 1310721
+PASS B64 size 0
+PASS B64 size 4294967296
+PASS B64 stale route rejected
+PASS B64 legacy device no false capacity
+PASS B64 unavailable OTA rejected
+PASS B64 corrupt descriptor rejected
+PASS B64 remote query rejected
+PASS B65.3 actual filesystem capacity
+PASS B65.3 effective allowance
+PASS B65.3 unauthorized storage query
+PASS B65.3 HTTP compatibility ceiling
+SKIP live disk boundary (transport ceiling binds)
+PASS B65.3 HMI storage snapshot
+PASS B65 real TCP binary stored 64KiB
+PASS B65 real TCP binary stored 2MiB
+PASS B65.2 waiting before HMI check
+PASS B65.2 wrong token rejected
+PASS B65.2 wrong digest rejected
+PASS B65 exact disk bytes test64.bin
+PASS B65 actual file size SIZE_FITS
+PASS B65.2 Web mirrors HMI SIZE_FITS
+PASS B65 exact disk bytes test2m.bin
+PASS B65 actual file size FILE_TOO_LARGE
+PASS B65.2 Web mirrors HMI FILE_TOO_LARGE
+PASS B65.2 failed check replaces old success
+PASS B65 actual boundary 1310720
+PASS B65 actual boundary 1310721
+PASS B65.3 stores 9 MiB file 0
+PASS B65.3 stores 9 MiB file 1
+PASS B65.3 stores 9 MiB file 2
+PASS B65.3 stores 9 MiB file 3
+PASS B65.3 cumulative >32 MiB
+PASS B65.3 HMI oversized OTA
+PASS B65.3 delete large large0.bin
+PASS B65.3 delete large large1.bin
+PASS B65.3 delete large large2.bin
+PASS B65.3 delete large large3.bin
+PASS B65.3 storage count after delete
+PASS B65 read-only capacity
+PASS B65 bad SHA rejected
+PASS B65 invalid name rejected
+PASS B65 wrong token rejected
+PASS B65 partial transfer accepted header
+PASS B65 partial discarded
+PASS B65 only committed files listed
+PASS B65 remote file list denied
+PASS B65 local deletion
+PASS B65.2 deleted receipt unavailable
+PASS B64 checks never deliver payload
+PASS B63 live resource endpoint
+PASS B63 remote resources rejected
+PASS B63 wrong local token rejected
+PASS wrong key rejected
+PASS wrong source IP rejected
+PASS only verified destination; source excluded
+PASS source route rejected by Core
+PASS stale route rejected
+PASS 17 byte file rejected
+PASS UDP cannot execute new TCP command
+PASS Wi-Fi TCP -> Core -> selected UDP destination, byte-exact ACK
+PASS same pending result by HMI STATUS
+PASS Core actual measurements reflect 16 payload bytes
+PASS debug resource and log returned
+PASS B63 Linux Core with simulated Wi-Fi peers
+[ESP32 GATEWAY B65.3 READY] FILE_TCP=50052 HMI=127.0.0.1:50050 TCP/UDP=127.0.0.1:50051 CAN=LOCKED
+[HEALTH] SLOT_I2C UNKNOWN -> OFFLINE
+[HEALTH] SLOT_SPI UNKNOWN -> OFFLINE
+[HEALTH] SLOT_UART UNKNOWN -> OFFLINE
+[ADDRESS] wifi_udp UNASSIGNED -> 127.0.0.2:5001
+[HEALTH] SLOT_UDP UNKNOWN -> READY
+[ADDRESS] wifi_udp2 UNASSIGNED -> 127.0.0.3:5001
+[HEALTH] SLOT_UDP2 UNKNOWN -> READY
+[HEALTH] SLOT_UDP3 UNKNOWN -> DISCOVERING
+[HEALTH] SLOT_UDP4 UNKNOWN -> DISCOVERING
+[DEVICE VERIFIED] wifi_udp target=D_wifi_udp_37eeaf0d357 id=00C96D5C3314 name=Net-Test protocol=WIFI_UDP firmware=1.7.1
+[DEVICE VERIFIED] wifi_udp2 target=D_wifi_udp2_37eeaf0d358 id=6CF232A7DBCC name=Net-Test protocol=WIFI_UDP firmware=1.7.1
+
+PASS: seven capacity boundary cases (reserve, block rounding, former 8 MiB, HTTP cap)
+SKIP: transport ceiling binds

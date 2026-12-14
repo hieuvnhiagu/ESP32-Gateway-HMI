@@ -1,0 +1,10 @@
+PASS: ten routes, User/Debug without key, source role, truthful disabled channels and unknown FS free space
+PASS: exact TCP SUBMIT, 16-byte queue receipt, metrics, invalid size/hex and missing marker rejected
+PASS: queue full, unknown reply, connection failure, busy snapshot; no automatic resend
+PASS: B65 HTTP raw binary streaming, exact TCP header/payload/digest, invalid name and size rejected
+PASS: B65.3 live storage HTTP proxy and gateway failure
+PASS: B65.2 status proxy, exact command, invalid receipt and connection failure
+PASS: 64 KiB binary exact round-trip, truncated upload cleanup, low-space rejection
+PASS: mount/init, text CRUD, binary upload/download, SHA-256, filename and limit checks, recovery, FS free metrics
+PASS: 126 SHA-256 streaming cases vs OpenSSL (0 to 1000000 bytes, variable chunks)
+PASS: JavaScript syntax

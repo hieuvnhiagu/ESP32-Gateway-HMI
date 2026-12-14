@@ -1,0 +1,6 @@
+cc_binary {
+    name: "esp32_gateway",
+    srcs: ["main.cpp", "ChannelManager.cpp", "Adapter.cpp", "HardwareAdapter.cpp", "EspAdapter.cpp", "DeviceRegistry.cpp", "PendingQueue.cpp", "ProtocolConverter.cpp"],
+    cpp_std: "c++17",
+    cflags: ["-Wall", "-Wextra", "-Wno-misleading-indentation"],
+}

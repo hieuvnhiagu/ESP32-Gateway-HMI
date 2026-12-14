@@ -1,0 +1,1 @@
+PASS: JS capacity validation, no sample, >8 MiB, exact boundary, +1 byte, empty/unsafe name, stale data, full count, busy

@@ -1,0 +1,8 @@
+android_app {
+    name: "ESP32GatewayHmi",
+    manifest: "AndroidManifest.xml",
+    srcs: ["src/**/*.kt"],
+    sdk_version: "current",
+    min_sdk_version: "26",
+    target_sdk_version: "34",
+}
